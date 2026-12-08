@@ -7,7 +7,7 @@ jobs:
       - name: Dependances
         run: |
           docker run --rm \
-            -v "$PWD":/ \
+            -v "$PWD":/project \
             -v $HOME/.cache/trivy:/root/.cache/ \
             aquasec/trivy:latest fs /requirements.txt
   Dockerfile:
